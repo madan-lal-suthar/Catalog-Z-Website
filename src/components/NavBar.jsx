@@ -6,11 +6,11 @@ export default function NavBar(){
           {/* <img src="" alt="" /> */}
           <span className="text-[22px] font-sans font-middle text-cyan-600">Catalog-Z</span>
         </div>
-        <div className="w-[30%] h-[1.2rem] bfg-indigo-200 mr-20 flex flex-row justify-between">
-          <Link to="/" className="text-slate-500 font-middle text-[16px] font-sans active:text-violet-700 hover:text-cyan-600">Photos</Link>
-          <Link to="/video" className="text-slate-500 font-middle text-[16px] font-sans active:text-violet-700 hover:text-cyan-600">Video</Link>
-          <Link to="/about" className="text-slate-500 font-middle text-[16px] font-sans active:text-violet-700 hover:text-cyan-600">About</Link>
-          <Link to="/contact" className="text-slate-500 font-middle text-[16px] font-sans active:text-violet-700 hover:text-cyan-600">Contact</Link>
+        <div className="w-[25%] h-[1.2rem] bfg-indigo-200 mr-20 flex flex-row justify-between">
+          <Link to="/" className="text-gray-400 font-semibold text-[18px] font-sans active:text-violet-700 hover:text-cyan-600">Photos</Link>
+          <Link to="/video" className="text-gray-400 font-semibold text-[18px] font-sans active:text-violet-700 hover:text-cyan-600">Video</Link>
+          <Link to="/about" className="text-gray-400 font-semibold text-[18px] font-sans active:text-violet-700 hover:text-cyan-600">About</Link>
+          <Link to="/contact" className="text-gray-400 font-semibold text-[18px] font-sans active:text-violet-700 hover:text-cyan-600">Contact</Link>
         </div>
     </div>
   )   

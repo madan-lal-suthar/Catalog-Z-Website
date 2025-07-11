@@ -1,3 +1,6 @@
+import PhotoBackground from "./PhotoBackGround"
 export default function home(){
-  return <h1>Home page</h1>
+  return <div className="h-200">
+    <PhotoBackground/>
+  </div>
 } 

@@ -5,12 +5,14 @@ import Contact from "./components/Contact"
 import About from "./components/About"
 import Video from "./components/Video"
 import Photos from "./components/Photos"
+import PhotoBackground from './components/PhotoBackGround'
 function App() {
 
   return (
     <>
       <BrowserRouter>
       <NavBar/>
+      {/* <PhotoBackground/> */}
         <Routes>
           <Route path="/" element= {<Photos/>} />
           <Route path="/video" element= {<Video/>} />

@@ -1,7 +1,7 @@
 import {Link} from "react-router-dom"
 export default function NavBar(){
   return(
-    <div className="w-[100%] shadow-[0_0px_10px_rgba(0,0,0,.5)] h-[3rem] flex flex-row justify-between items-center static">
+    <div className="w-[100%] shadow-[0_0px_10px_rgba(0,0,0,.5)] h-[4rem] flex flex-row justify-between items-center static">
         <div className="w-[10%] h-[2rem flex flex-row justify-end">
           {/* <img src="" alt="" /> */}
           <span className="text-[22px] font-sans font-middle text-cyan-600">Catalog-Z</span>

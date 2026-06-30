@@ -5,7 +5,7 @@ import Contact from "./components/Contact"
 import About from "./components/About"
 import Video from "./components/Video"
 import Photos from "./components/Photos"
-import PhotoBackground from './components/PhotoBackGround'
+import PhotoBackground from "./components/PhotoBackground"
 function App() {
 
   return (
